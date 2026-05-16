@@ -1,0 +1,56 @@
+com.example.accountbook.app-customview-poolingcontainer-1.0.0-0 C:\Users\wangh\.gradle\caches\transforms-4\0309a98dcd540812645793bd8201e89b\transformed\customview-poolingcontainer-1.0.0\res
+com.example.accountbook.app-navigation-runtime-2.7.7-1 C:\Users\wangh\.gradle\caches\transforms-4\0e7907f64715280d4f4dcc46dd169df8\transformed\navigation-runtime-2.7.7\res
+com.example.accountbook.app-savedstate-1.2.1-2 C:\Users\wangh\.gradle\caches\transforms-4\12f10bfb00a46a3bc816e922a01f1c38\transformed\savedstate-1.2.1\res
+com.example.accountbook.app-navigation-runtime-ktx-2.7.7-3 C:\Users\wangh\.gradle\caches\transforms-4\14542f75addc48415c85029c3101c0f7\transformed\navigation-runtime-ktx-2.7.7\res
+com.example.accountbook.app-lifecycle-livedata-2.8.0-4 C:\Users\wangh\.gradle\caches\transforms-4\160105a86065dd2ffb3c8542f0fa5e78\transformed\lifecycle-livedata-2.8.0\res
+com.example.accountbook.app-appcompat-resources-1.7.0-5 C:\Users\wangh\.gradle\caches\transforms-4\195a68e0b4c38c62e88b7b788dcba921\transformed\appcompat-resources-1.7.0\res
+com.example.accountbook.app-cardview-1.0.0-6 C:\Users\wangh\.gradle\caches\transforms-4\21dac720668862d948827896d44b7678\transformed\cardview-1.0.0\res
+com.example.accountbook.app-savedstate-ktx-1.2.1-7 C:\Users\wangh\.gradle\caches\transforms-4\2d3da1679b9f8db9385123ec0a3d6e4e\transformed\savedstate-ktx-1.2.1\res
+com.example.accountbook.app-room-ktx-2.6.1-8 C:\Users\wangh\.gradle\caches\transforms-4\3b08ead580c182c2f1fd559ffcd01793\transformed\room-ktx-2.6.1\res
+com.example.accountbook.app-lifecycle-livedata-core-2.8.0-9 C:\Users\wangh\.gradle\caches\transforms-4\3cb2d5c864a6ff8b15f041aa1a13064c\transformed\lifecycle-livedata-core-2.8.0\res
+com.example.accountbook.app-navigation-ui-ktx-2.7.7-10 C:\Users\wangh\.gradle\caches\transforms-4\3cfcf6eac82b05cbb050a2e327fb9808\transformed\navigation-ui-ktx-2.7.7\res
+com.example.accountbook.app-slidingpanelayout-1.2.0-11 C:\Users\wangh\.gradle\caches\transforms-4\3d312b84b779f34be73e785817ad916a\transformed\slidingpanelayout-1.2.0\res
+com.example.accountbook.app-navigation-ui-2.7.7-12 C:\Users\wangh\.gradle\caches\transforms-4\3dc6679dd03e1ba1f94105ec7accaa43\transformed\navigation-ui-2.7.7\res
+com.example.accountbook.app-lifecycle-process-2.8.0-13 C:\Users\wangh\.gradle\caches\transforms-4\3f85a520671f80321fdd8cc8fc4a58fd\transformed\lifecycle-process-2.8.0\res
+com.example.accountbook.app-appcompat-1.7.0-14 C:\Users\wangh\.gradle\caches\transforms-4\43960934cbbfab0350b3b40ff340eb52\transformed\appcompat-1.7.0\res
+com.example.accountbook.app-constraintlayout-2.1.4-15 C:\Users\wangh\.gradle\caches\transforms-4\52c5136afe3c58806eafd1fb001fffaf\transformed\constraintlayout-2.1.4\res
+com.example.accountbook.app-lifecycle-livedata-ktx-2.8.0-16 C:\Users\wangh\.gradle\caches\transforms-4\551161ffdf90e17849950f1792fe676a\transformed\lifecycle-livedata-ktx-2.8.0\res
+com.example.accountbook.app-emoji2-views-helper-1.3.0-17 C:\Users\wangh\.gradle\caches\transforms-4\55416e7f85ac3f9a554e335cf5af1f15\transformed\emoji2-views-helper-1.3.0\res
+com.example.accountbook.app-fragment-1.6.2-18 C:\Users\wangh\.gradle\caches\transforms-4\612c698d7b51bc1ab98160c9272502c5\transformed\fragment-1.6.2\res
+com.example.accountbook.app-transition-1.5.0-19 C:\Users\wangh\.gradle\caches\transforms-4\6152094bcfe5474b203b6c848305aa5d\transformed\transition-1.5.0\res
+com.example.accountbook.app-startup-runtime-1.1.1-20 C:\Users\wangh\.gradle\caches\transforms-4\65505ec9fc3ee6ef26a2c2f56c225536\transformed\startup-runtime-1.1.1\res
+com.example.accountbook.app-lifecycle-viewmodel-release-21 C:\Users\wangh\.gradle\caches\transforms-4\68972522918651a0818f2f9f8f9b062a\transformed\lifecycle-viewmodel-release\res
+com.example.accountbook.app-core-runtime-2.2.0-22 C:\Users\wangh\.gradle\caches\transforms-4\72c839eefd0152632ed11edd1c64596a\transformed\core-runtime-2.2.0\res
+com.example.accountbook.app-recyclerview-1.3.2-23 C:\Users\wangh\.gradle\caches\transforms-4\79d577dfa1e526dd63fd6f3e3d9659b8\transformed\recyclerview-1.3.2\res
+com.example.accountbook.app-core-1.13.1-24 C:\Users\wangh\.gradle\caches\transforms-4\83ada6119036e4651f120e57f5efb93c\transformed\core-1.13.1\res
+com.example.accountbook.app-lifecycle-livedata-core-ktx-2.8.0-25 C:\Users\wangh\.gradle\caches\transforms-4\87926bd21dbe16c7836e3ded39b34d97\transformed\lifecycle-livedata-core-ktx-2.8.0\res
+com.example.accountbook.app-core-ktx-1.13.1-26 C:\Users\wangh\.gradle\caches\transforms-4\8cdba41e5f592cb8e2dac3cc52a71c7d\transformed\core-ktx-1.13.1\res
+com.example.accountbook.app-activity-ktx-1.8.0-27 C:\Users\wangh\.gradle\caches\transforms-4\8d42c300faac831759626a846ed7b6e8\transformed\activity-ktx-1.8.0\res
+com.example.accountbook.app-navigation-common-ktx-2.7.7-28 C:\Users\wangh\.gradle\caches\transforms-4\94fade7c722a95bfecfd6aafec343aa4\transformed\navigation-common-ktx-2.7.7\res
+com.example.accountbook.app-sqlite-framework-2.4.0-29 C:\Users\wangh\.gradle\caches\transforms-4\983b3ad6824b704f119694420f10866c\transformed\sqlite-framework-2.4.0\res
+com.example.accountbook.app-window-1.0.0-30 C:\Users\wangh\.gradle\caches\transforms-4\99e26de6acef4c6ee6a9cd5c947bcf38\transformed\window-1.0.0\res
+com.example.accountbook.app-annotation-experimental-1.4.0-31 C:\Users\wangh\.gradle\caches\transforms-4\9a5d2362d925bbf3d56bf6193575e85f\transformed\annotation-experimental-1.4.0\res
+com.example.accountbook.app-room-runtime-2.6.1-32 C:\Users\wangh\.gradle\caches\transforms-4\a8ccdba2e1336bf277afd4fb847596c7\transformed\room-runtime-2.6.1\res
+com.example.accountbook.app-coordinatorlayout-1.1.0-33 C:\Users\wangh\.gradle\caches\transforms-4\bdb6a312cbe09f30dd67673d9931530a\transformed\coordinatorlayout-1.1.0\res
+com.example.accountbook.app-drawerlayout-1.1.1-34 C:\Users\wangh\.gradle\caches\transforms-4\c92d79ce6a91d2c464627b1261781414\transformed\drawerlayout-1.1.1\res
+com.example.accountbook.app-emoji2-1.3.0-35 C:\Users\wangh\.gradle\caches\transforms-4\c9afeb03ea54f148baee5ea9afbb21c1\transformed\emoji2-1.3.0\res
+com.example.accountbook.app-profileinstaller-1.3.1-36 C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\res
+com.example.accountbook.app-lifecycle-runtime-ktx-release-37 C:\Users\wangh\.gradle\caches\transforms-4\ccd4c5c9a5490b0104a17431bd2a580d\transformed\lifecycle-runtime-ktx-release\res
+com.example.accountbook.app-viewpager2-1.1.0-beta02-38 C:\Users\wangh\.gradle\caches\transforms-4\d106b0a4f599654d97411931c5df9bfd\transformed\viewpager2-1.1.0-beta02\res
+com.example.accountbook.app-navigation-fragment-ktx-2.7.7-39 C:\Users\wangh\.gradle\caches\transforms-4\d1d41a3351a1c7e72384a2f9351aa85f\transformed\navigation-fragment-ktx-2.7.7\res
+com.example.accountbook.app-activity-1.8.0-40 C:\Users\wangh\.gradle\caches\transforms-4\d1e14f6693ddb27b59506c2858c8cb2c\transformed\activity-1.8.0\res
+com.example.accountbook.app-lifecycle-runtime-release-41 C:\Users\wangh\.gradle\caches\transforms-4\e044084ac392928cad24d89b74d88708\transformed\lifecycle-runtime-release\res
+com.example.accountbook.app-fragment-ktx-1.6.2-42 C:\Users\wangh\.gradle\caches\transforms-4\e08063a3f012b185811e7ef0a70f2871\transformed\fragment-ktx-1.6.2\res
+com.example.accountbook.app-lifecycle-viewmodel-ktx-2.8.0-43 C:\Users\wangh\.gradle\caches\transforms-4\e0928e1b75ad5cfc0b28713113adfc75\transformed\lifecycle-viewmodel-ktx-2.8.0\res
+com.example.accountbook.app-material-1.12.0-44 C:\Users\wangh\.gradle\caches\transforms-4\ec40cb583dd68c5f099876bf1a63e980\transformed\material-1.12.0\res
+com.example.accountbook.app-navigation-fragment-2.7.7-45 C:\Users\wangh\.gradle\caches\transforms-4\ed7eea6b429e1394ddc28a8c9f978f2a\transformed\navigation-fragment-2.7.7\res
+com.example.accountbook.app-lifecycle-viewmodel-savedstate-2.8.0-46 C:\Users\wangh\.gradle\caches\transforms-4\ee9daa803291724627dc8ec4655081cd\transformed\lifecycle-viewmodel-savedstate-2.8.0\res
+com.example.accountbook.app-navigation-common-2.7.7-47 C:\Users\wangh\.gradle\caches\transforms-4\f2c49d8aab340c8e84247d971687996b\transformed\navigation-common-2.7.7\res
+com.example.accountbook.app-sqlite-2.4.0-48 C:\Users\wangh\.gradle\caches\transforms-4\f8b0c06deeaa453f5ba41041225b8fc1\transformed\sqlite-2.4.0\res
+com.example.accountbook.app-pngs-49 C:\programming\vibe_coding\Android\account book\app\build\generated\res\pngs\debug
+com.example.accountbook.app-resValues-50 C:\programming\vibe_coding\Android\account book\app\build\generated\res\resValues\debug
+com.example.accountbook.app-packageDebugResources-51 C:\programming\vibe_coding\Android\account book\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.accountbook.app-packageDebugResources-52 C:\programming\vibe_coding\Android\account book\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.accountbook.app-debug-53 C:\programming\vibe_coding\Android\account book\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.accountbook.app-debug-54 C:\programming\vibe_coding\Android\account book\app\src\debug\res
+com.example.accountbook.app-main-55 C:\programming\vibe_coding\Android\account book\app\src\main\res

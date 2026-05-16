@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew assembleDebug)",
+      "Read(//c/Users/**)",
+      "Read(//c/Users/wangh/.gradle/wrapper/dists//**)",
+      "Bash(gradle wrapper *)",
+      "Bash(curl -sL \"https://services.gradle.org/distributions/gradle-8.6-bin.zip\" -o /tmp/gradle-8.6-bin.zip)",
+      "Bash(unzip -q -o /tmp/gradle-8.6-bin.zip \"gradle-8.6/lib/gradle-wrapper-8.6.jar\" -d /tmp/)",
+      "Bash(java -cp gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain --gradle-version=8.6)",
+      "Bash(\"C:/Program Files/Android/Android Studio/jbr/bin/java\" -cp gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain --gradle-version=8.6)",
+      "Bash(export JAVA_HOME=\"C:/Program Files/Android/Android Studio/jbr\")",
+      "Bash(./gradlew.bat assembleDebug)",
+      "Bash(./gradlew.bat clean *)"
+    ]
+  }
+}

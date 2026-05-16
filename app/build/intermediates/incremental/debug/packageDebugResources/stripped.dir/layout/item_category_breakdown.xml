@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingVertical="8dp">
+
+    <TextView
+        android:id="@+id/tv_cat_name"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="@dimen/text_medium"
+        android:textStyle="bold" />
+
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="16dp"
+        android:layout_weight="1"
+        android:layout_marginHorizontal="8dp">
+
+        <View
+            android:id="@+id/view_bar_bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#1A000000" />
+
+        <View
+            android:id="@+id/view_bar"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:background="@color/expense_color" />
+
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tv_cat_amount"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:text=""
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="@dimen/text_medium" />
+
+    <TextView
+        android:id="@+id/tv_cat_percent"
+        android:layout_width="44dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:gravity="end"
+        android:text=""
+        android:textColor="?attr/colorOnSurfaceVariant"
+        android:textSize="@dimen/text_small" />
+
+</LinearLayout>

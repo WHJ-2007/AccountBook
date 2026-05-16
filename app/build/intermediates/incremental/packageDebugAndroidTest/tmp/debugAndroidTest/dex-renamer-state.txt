@@ -1,0 +1,4 @@
+#Sat May 16 01:46:04 GMT+08:00 2026
+base.0=C\:\\programming\\vibe_coding\\Android\\account book\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

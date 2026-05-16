@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "com.example.accountbook.app-debug-53:/layout_item_category_breakdown.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/layout/item_category_breakdown.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/layout_fragment_stats.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/layout/fragment_stats.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/layout_activity_main.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/drawable_ic_stats.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/drawable/ic_stats.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/menu_bottom_nav.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/menu/bottom_nav.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/drawable_circle_bg.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/drawable/circle_bg.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/navigation_nav_graph.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/drawable_ic_prev.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/drawable/ic_prev.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/drawable_ic_add.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/drawable_ic_next.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/drawable/ic_next.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/color_chip_bg_selector.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/color/chip_bg_selector.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/layout_item_transaction.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/layout_fragment_home.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/layout_fragment_add.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/layout/fragment_add.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/drawable_tag_bg.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/drawable/tag_bg.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-debug-53:/drawable_ic_home.xml.flat",
+        "source": "com.example.accountbook.app-main-55:/drawable/ic_home.xml"
+    }
+]

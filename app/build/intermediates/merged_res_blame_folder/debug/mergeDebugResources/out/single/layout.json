@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.accountbook.app-mergeDebugResources-52:/layout/activity_main.xml",
+        "source": "com.example.accountbook.app-main-55:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-mergeDebugResources-52:/layout/fragment_stats.xml",
+        "source": "com.example.accountbook.app-main-55:/layout/fragment_stats.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-mergeDebugResources-52:/layout/item_category_breakdown.xml",
+        "source": "com.example.accountbook.app-main-55:/layout/item_category_breakdown.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-mergeDebugResources-52:/layout/fragment_add.xml",
+        "source": "com.example.accountbook.app-main-55:/layout/fragment_add.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-mergeDebugResources-52:/layout/item_transaction.xml",
+        "source": "com.example.accountbook.app-main-55:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "com.example.accountbook.app-mergeDebugResources-52:/layout/fragment_home.xml",
+        "source": "com.example.accountbook.app-main-55:/layout/fragment_home.xml"
+    }
+]

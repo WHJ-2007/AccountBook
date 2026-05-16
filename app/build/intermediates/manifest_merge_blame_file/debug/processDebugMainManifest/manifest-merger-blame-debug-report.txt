@@ -1,0 +1,172 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.accountbook"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+11-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:4:5-77
+11-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:4:22-74
+12
+13    <permission
+13-->[androidx.core:core:1.13.1] C:\Users\wangh\.gradle\caches\transforms-4\83ada6119036e4651f120e57f5efb93c\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+14        android:name="com.example.accountbook.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.13.1] C:\Users\wangh\.gradle\caches\transforms-4\83ada6119036e4651f120e57f5efb93c\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.13.1] C:\Users\wangh\.gradle\caches\transforms-4\83ada6119036e4651f120e57f5efb93c\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.example.accountbook.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.13.1] C:\Users\wangh\.gradle\caches\transforms-4\83ada6119036e4651f120e57f5efb93c\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.13.1] C:\Users\wangh\.gradle\caches\transforms-4\83ada6119036e4651f120e57f5efb93c\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:6:5-32:19
+20        android:name="com.example.accountbook.AccountBookApp"
+20-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:7:9-39
+21        android:allowBackup="true"
+21-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:8:9-35
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.13.1] C:\Users\wangh\.gradle\caches\transforms-4\83ada6119036e4651f120e57f5efb93c\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+23        android:debuggable="true"
+24        android:extractNativeLibs="false"
+25        android:icon="@mipmap/ic_launcher"
+25-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:9:9-43
+26        android:label="@string/app_name"
+26-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:10:9-41
+27        android:roundIcon="@mipmap/ic_launcher_round"
+27-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:11:9-54
+28        android:supportsRtl="true"
+28-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:12:9-35
+29        android:testOnly="true"
+30        android:theme="@style/Theme.AccountBook" >
+30-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:13:9-49
+31        <activity
+31-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:14:9-22:20
+32            android:name="com.example.accountbook.MainActivity"
+32-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:15:13-41
+33            android:exported="true"
+33-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:16:13-36
+34            android:theme="@style/Theme.AccountBook" >
+34-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:17:13-53
+35            <intent-filter>
+35-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:18:13-21:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:19:17-69
+36-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:19:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:20:17-77
+38-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:20:27-74
+39            </intent-filter>
+40        </activity>
+41
+42        <service
+42-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:24:9-31:19
+43            android:name="com.example.accountbook.service.NotificationListener"
+43-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:25:13-57
+44            android:exported="true"
+44-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:26:13-36
+45            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+45-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:27:13-87
+46            <intent-filter>
+46-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:28:13-30:29
+47                <action android:name="android.service.notification.NotificationListenerService" />
+47-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:29:17-99
+47-->C:\programming\vibe_coding\Android\account book\app\src\main\AndroidManifest.xml:29:25-96
+48            </intent-filter>
+49        </service>
+50
+51        <provider
+51-->[androidx.emoji2:emoji2:1.3.0] C:\Users\wangh\.gradle\caches\transforms-4\c9afeb03ea54f148baee5ea9afbb21c1\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+52            android:name="androidx.startup.InitializationProvider"
+52-->[androidx.emoji2:emoji2:1.3.0] C:\Users\wangh\.gradle\caches\transforms-4\c9afeb03ea54f148baee5ea9afbb21c1\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+53            android:authorities="com.example.accountbook.androidx-startup"
+53-->[androidx.emoji2:emoji2:1.3.0] C:\Users\wangh\.gradle\caches\transforms-4\c9afeb03ea54f148baee5ea9afbb21c1\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+54            android:exported="false" >
+54-->[androidx.emoji2:emoji2:1.3.0] C:\Users\wangh\.gradle\caches\transforms-4\c9afeb03ea54f148baee5ea9afbb21c1\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+55            <meta-data
+55-->[androidx.emoji2:emoji2:1.3.0] C:\Users\wangh\.gradle\caches\transforms-4\c9afeb03ea54f148baee5ea9afbb21c1\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+56                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+56-->[androidx.emoji2:emoji2:1.3.0] C:\Users\wangh\.gradle\caches\transforms-4\c9afeb03ea54f148baee5ea9afbb21c1\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+57                android:value="androidx.startup" />
+57-->[androidx.emoji2:emoji2:1.3.0] C:\Users\wangh\.gradle\caches\transforms-4\c9afeb03ea54f148baee5ea9afbb21c1\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+58            <meta-data
+58-->[androidx.lifecycle:lifecycle-process:2.8.0] C:\Users\wangh\.gradle\caches\transforms-4\3f85a520671f80321fdd8cc8fc4a58fd\transformed\lifecycle-process-2.8.0\AndroidManifest.xml:29:13-31:52
+59                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+59-->[androidx.lifecycle:lifecycle-process:2.8.0] C:\Users\wangh\.gradle\caches\transforms-4\3f85a520671f80321fdd8cc8fc4a58fd\transformed\lifecycle-process-2.8.0\AndroidManifest.xml:30:17-78
+60                android:value="androidx.startup" />
+60-->[androidx.lifecycle:lifecycle-process:2.8.0] C:\Users\wangh\.gradle\caches\transforms-4\3f85a520671f80321fdd8cc8fc4a58fd\transformed\lifecycle-process-2.8.0\AndroidManifest.xml:31:17-49
+61            <meta-data
+61-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+62                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+62-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+63                android:value="androidx.startup" />
+63-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+64        </provider>
+65
+66        <uses-library
+66-->[androidx.window:window:1.0.0] C:\Users\wangh\.gradle\caches\transforms-4\99e26de6acef4c6ee6a9cd5c947bcf38\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
+67            android:name="androidx.window.extensions"
+67-->[androidx.window:window:1.0.0] C:\Users\wangh\.gradle\caches\transforms-4\99e26de6acef4c6ee6a9cd5c947bcf38\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
+68            android:required="false" />
+68-->[androidx.window:window:1.0.0] C:\Users\wangh\.gradle\caches\transforms-4\99e26de6acef4c6ee6a9cd5c947bcf38\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
+69        <uses-library
+69-->[androidx.window:window:1.0.0] C:\Users\wangh\.gradle\caches\transforms-4\99e26de6acef4c6ee6a9cd5c947bcf38\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
+70            android:name="androidx.window.sidecar"
+70-->[androidx.window:window:1.0.0] C:\Users\wangh\.gradle\caches\transforms-4\99e26de6acef4c6ee6a9cd5c947bcf38\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
+71            android:required="false" />
+71-->[androidx.window:window:1.0.0] C:\Users\wangh\.gradle\caches\transforms-4\99e26de6acef4c6ee6a9cd5c947bcf38\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
+72
+73        <service
+73-->[androidx.room:room-runtime:2.6.1] C:\Users\wangh\.gradle\caches\transforms-4\a8ccdba2e1336bf277afd4fb847596c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+74            android:name="androidx.room.MultiInstanceInvalidationService"
+74-->[androidx.room:room-runtime:2.6.1] C:\Users\wangh\.gradle\caches\transforms-4\a8ccdba2e1336bf277afd4fb847596c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+75            android:directBootAware="true"
+75-->[androidx.room:room-runtime:2.6.1] C:\Users\wangh\.gradle\caches\transforms-4\a8ccdba2e1336bf277afd4fb847596c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+76            android:exported="false" />
+76-->[androidx.room:room-runtime:2.6.1] C:\Users\wangh\.gradle\caches\transforms-4\a8ccdba2e1336bf277afd4fb847596c7\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+77
+78        <receiver
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+79            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+80            android:directBootAware="false"
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+81            android:enabled="true"
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+82            android:exported="true"
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+83            android:permission="android.permission.DUMP" >
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+84            <intent-filter>
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+85                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+86            </intent-filter>
+87            <intent-filter>
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+88                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+89            </intent-filter>
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+91                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+92            </intent-filter>
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+94                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\wangh\.gradle\caches\transforms-4\cc99a4b6c191ed93e591f74ad428fe08\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+95            </intent-filter>
+96        </receiver>
+97    </application>
+98
+99</manifest>

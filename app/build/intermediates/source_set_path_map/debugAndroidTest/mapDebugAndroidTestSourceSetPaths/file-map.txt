@@ -1,0 +1,4 @@
+com.example.accountbook.test.app-androidTest-0 C:\programming\vibe_coding\Android\account book\app\build\generated\res\resValues\androidTest\debug
+com.example.accountbook.test.app-mergeDebugAndroidTestResources-1 C:\programming\vibe_coding\Android\account book\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.accountbook.test.app-mergeDebugAndroidTestResources-2 C:\programming\vibe_coding\Android\account book\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.accountbook.test.app-debugAndroidTest-3 C:\programming\vibe_coding\Android\account book\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
